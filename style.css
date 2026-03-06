@@ -1,0 +1,98 @@
+/* page */
+body{
+    margin:0;
+    font-family:Arial, Helvetica, sans-serif;
+    color:white;
+    text-align:center;
+}
+
+/* background video */
+#bg-video{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    z-index:-2;
+}
+
+/* dark overlay */
+.overlay{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.7);
+    z-index:-1;
+}
+
+/* headings style */
+h1,h2{
+    -webkit-text-stroke:2px red;
+    letter-spacing:3px;
+    text-shadow:
+        0 0 5px red,
+        0 0 15px red,
+        0 8px 15px rgba(255,0,0,0.6);
+}
+
+/* SIDE BY SIDE MEDIA */
+.media-row{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:40px;
+    flex-wrap:wrap;
+    margin:40px 0;
+}
+
+/* poster & trailer */
+.media-row img,
+.media-row video{
+    width:450px;
+    height:450px;
+    object-fit:cover;
+    border-radius:15px;
+    box-shadow:0 0 25px rgba(255,0,0,0.6);
+    transition:0.4s;
+}
+
+/* hover effect */
+.media-row img:hover,
+.media-row video:hover{
+    transform:scale(1.05);
+    box-shadow:0 0 40px red;
+}
+
+/* description text */
+.desc{
+    width:70%;
+    margin:auto;
+    line-height:1.6;
+    color:#ddd;
+}
+
+/* divider */
+hr{
+    width:80%;
+    border:1px solid rgba(255,255,255,0.2);
+    margin:50px auto;
+}
+audio{
+    width:100%;
+    max-width:900px;
+    display:block;
+    margin:40px auto;
+
+    background:transparent;   /* remove black bg */
+    border-radius:40px;
+    padding:10px;
+
+    /* OUTER GLOW ONLY */
+    box-shadow:
+        0 0 15px red,
+        0 0 35px rgba(255,0,0,0.8),
+        0 0 60px rgba(255,0,0,0.6);
+}
